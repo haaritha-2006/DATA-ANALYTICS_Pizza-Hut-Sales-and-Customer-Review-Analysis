@@ -1,0 +1,1 @@
+SELECT * FROM pizza_hut.pizza_sales_cleaned;
