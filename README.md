@@ -31,7 +31,7 @@ An interactive Power BI dashboard project focused on analyzing Pizza Hut's sales
 ![Category Insights](<Pizza Hut Dashboards/Category Insights.png>)
 
 ### ⭐ Customer Insights & Review Analysis
-![Customer Insights](<Pizza Hut Dashboards/Customer Insights & Review Analysis.png>)
+![Customer Insights](<Pizza Hut Dashboards/Customer Insights and Review.png>)
 
 ## 📌 Key Metrics
 
